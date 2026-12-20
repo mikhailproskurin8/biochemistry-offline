@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e191d">
+  <meta name="description" content="Тренажёр к экзамену по биохимии. 832 вопроса с автономным режимом.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Биохимия">
+  <title>Биохимия · Тренажёр офлайн</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="stylesheet" href="./trainer.css">
+  <link rel="stylesheet" href="./pwa.css">
+  <script defer src="./trainer.js"></script>
+  <script defer src="./pwa.js"></script>
+</head>
+<body>
+  <aside class="pwa-panel" aria-label="Автономный режим">
+    <div class="pwa-card">
+      <div class="pwa-status-line">
+        <span id="pwa-status" role="status" aria-live="polite">Подготавливаем офлайн-режим…</span>
+        <button id="pwa-install" class="pwa-action" type="button" hidden>Установить</button>
+        <button id="pwa-retry" class="pwa-action" type="button" hidden>Повторить</button>
+      </div>
+      <p id="pwa-hint" hidden></p>
+    </div>
+  </aside>
+  <main>
+    <p>Загрузка тренажёра…</p>
+    <noscript>Для прохождения тестов необходимо открыть страницу в браузере с поддержкой JavaScript.</noscript>
+  </main>
+</body>
+</html>
